@@ -46,10 +46,7 @@ Los cuadernos están organizados según la estructura **Curso → Semana → Lab
 │       ├── Lab07_Scikit_Learn
 │       ├── Lab08_Overfitting
 │       └── Lab09_Regularization
-│
-└── Curso 2 — Algoritmos de Aprendizaje Avanzados
-    └── Semana 1 — Redes Neuronales
-        └── Lab01_Neurons_and_Layers
+
 ```
 
 ---
